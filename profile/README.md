@@ -30,6 +30,8 @@
 
 ---
 
+- Featured in [chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) (35k+ stars) · [Glama MCP Grade A](https://glama.ai/mcp/connectors/center.aiclub/ai-club)
+
 ## 官方浏览器插件 & 命令行工具
 
 - **Chrome Web Store**：[AI CLUB Price Helper](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini)
